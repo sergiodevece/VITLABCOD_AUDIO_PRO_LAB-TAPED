@@ -1,12 +1,16 @@
-# Informe de validación · RC1
+# Validación · LAB-TAPED 1.0.0 RC1 AUfix
 
-> Documento histórico de la RC1. Consulta los [resultados posteriores en el Mac y la revisión del AU](au-rc2.md) antes de instalar o evaluar el componente.
+**Referencia oficial para las pruebas de estudio · 1 de enero de 2027**
 
-**1 de enero de 2027 · Compilación cruzada desde Linux x86-64**
+## Resultado actual en macOS
 
-La referencia aprobada es LAB-TAPED DSP-05 Miel. El estado de la candidata nativa sigue abierto hasta comprobar los sistemas de destino. Una prueba de anfitrión en Linux cubre el motor y sus adaptadores en esa plataforma. Las estructuras Mach-O y PE se inspeccionan por separado.
+En el Apple M5, Codex obtuvo **PASS en `auval`** con arm64 nativo y x86_64 mediante Rosetta. Pasaron los 94 parámetros, las 75 conversiones de texto, la automatización, la persistencia, la reapertura del editor y `Validar.command`. Las 17 escenas coincidieron bit a bit con RC1 en 9.792.000 muestras por arquitectura.
 
-## Evidencia disponible
+Persisten 18 avisos de gestión de búferes. Las 24 pruebas adicionales por arquitectura confirmaron la equivalencia del audio. Consulta el [informe de RC1 AUfix](rc1-aufix.md) para identificar el componente y la entrega privada.
+
+## Historial de ensayos de la RC1 original en Linux
+
+Los ensayos siguientes documentan la integración inicial, anterior a AUfix. Sus cifras y hashes se conservan para reproducir esa etapa. La [variante RC2](au-rc2.md) queda archivada por separado.
 
 | Ensayo | Resultado | Alcance |
 |---|---|---|
@@ -17,28 +21,30 @@ La referencia aprobada es LAB-TAPED DSP-05 Miel. El estado de la candidata nativ
 | [Pedalboard 0.9.26](pruebas/pedalboard-linux.txt) | 24/24 configuraciones | Anfitrión externo Linux, 1→1 y 2→2, bloques de 64, 511 y 1.024 muestras, cuatro frecuencias |
 | [Puente y cargador](pruebas/puente.txt) | 17 × 94 parámetros y 103 valores de vista | Serialización, errores de entrada y firma del cargador WebView2 |
 | [Editor local en Chromium](pruebas/editor.txt) | Ambas vías de mensajes simuladas | Seis paneles, escenas, gestos, BPM, controles de directo, mono y tamaños de ventana |
-| [Paquetes y hashes](pruebas/paquetes.txt) | Tres paquetes inspeccionados | Arquitecturas, identificadores, puntos de entrada, dependencias, recursos y hashes de código |
+| [Paquetes y hashes de la RC1 original](pruebas/paquetes.txt) | Tres paquetes inspeccionados | Arquitecturas, identificadores, puntos de entrada, dependencias, recursos y hashes de código |
 
 Cada escena se procesó a 48 kHz con 198.621 cuadros de entrada seguidos de 384.000 de silencio. En el ensayo float32 se construyeron por separado la referencia original y el adaptador integrado. En la segunda comparación se aplicó la salida del banco web para contrastar sus WAV PCM24. Además, la entrada mono expandida a estéreo y la entrada estéreo con ambos canales idénticos coincidieron con bloques de 128 y 509 muestras, respectivamente. La paridad medida se limita a este banco y estas condiciones.
 
 Las pruebas instrumentadas de los adaptadores en Linux pasaron AddressSanitizer y UndefinedBehaviorSanitizer. La detección de fugas quedó desactivada. No se ha certificado el uso de CPU ni la estabilidad en sesiones extensas.
 
-## Firmas y ejecución pendiente
+## Cobertura por plataforma
 
-- **Mac.** Las 123 páginas de código en las cuatro combinaciones de formato y arquitectura coinciden con sus hashes. También coinciden los sellos de Info.plist y de los recursos. El verificador de rcodesign informa de contenido CMS ausente en la firma ad hoc. El contenedor CMS está vacío y no hay Team ID. Queda por comprobar la aceptación con `codesign` de Apple y con cada anfitrión. No hay Developer ID ni notarización.
+- **Mac.** En el M5, la comprobación estricta de `codesign` aceptó las firmas ad hoc de la entrega inicial. El AU corregido pasó posteriormente `auval`. La distribución con Developer ID y notarización sigue pendiente.
 - **Windows.** Se ha comprobado el binario PE32+ y el cargador firmado por Microsoft. No se ha ejecutado el VST3 x64 en Windows. El intento con Wine no llegó a cargarlo porque el entorno impidió crear el socket local del servidor.
-- **Editor.** Las capturas y pruebas de gestos se realizaron en Chromium. Quedan por validar el alojamiento real en WKWebView y WebView2, el respaldo Win32, el foco del teclado y los cambios de escala del sistema.
+- **Editor.** Tras los ensayos en Chromium, Codex comprobó los editores reales en WKWebView en el M5. La vista de Windows con WebView2 y la alternativa Win32 siguen pendientes de prueba en Windows.
 
 ## Protocolo de aceptación en estudio
+
+La tabla registra exclusivamente pruebas en DAW. Los resultados de `auval` y los anfitriones de ensayo se documentan aparte.
 
 Crea una sesión de prueba con nivel de monitor reducido. Conserva una pista seca para comparar a igual volumen. Registra por separado cada combinación de formato y arquitectura.
 
 | Sistema | Carga | Vista | Escucha | Reapertura |
 |---|---|---|---|---|
-| Mac arm64 · AUv2 · Logic | Pendiente | Pendiente | Pendiente | Pendiente |
-| Mac Intel · AUv2 · Logic | Pendiente | Pendiente | Pendiente | Pendiente |
+| Mac arm64 · AUv2 RC1 AUfix · Logic | Pendiente | Pendiente | Pendiente | Pendiente |
+| Mac Intel físico · AUv2 RC1 AUfix · Logic | Pendiente | Pendiente | Pendiente | Pendiente |
 | Mac arm64 · VST3 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Mac Intel · VST3 | Pendiente | Pendiente | Pendiente | Pendiente |
+| Mac Intel físico · VST3 | Pendiente | Pendiente | Pendiente | Pendiente |
 | Windows x64 · VST3 | Pendiente | Pendiente | Pendiente | Pendiente |
 
 1. Comprueba la instalación y ejecuta el validador del paquete. En AU registra `auval -v aufx Tp05 VtLC`. En VST3 registra el resultado del anfitrión incluido y, si está disponible, del validador de Steinberg.

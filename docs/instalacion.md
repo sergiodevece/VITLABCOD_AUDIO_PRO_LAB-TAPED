@@ -1,15 +1,17 @@
-# Instalación privada · 1.0.0 RC1
+# Instalación privada · 1.0.0 RC1 AUfix
 
-> Documento histórico de la RC1. Consulta los [resultados posteriores en el Mac y la revisión del AU](au-rc2.md) antes de instalar o evaluar el componente.
+**El Mac de validación ya tiene instalado el AU corregido.** En ese equipo puedes pasar directamente a las [pruebas en Logic](validacion.md#protocolo-de-aceptación-en-estudio).
 
-Los ZIP de prueba se entregan por separado. Extrae la carpeta completa antes de instalar. Cierra el DAW y conserva cualquier versión anterior fuera de las carpetas que explora el anfitrión. Comprueba los [identificadores y hashes de la compilación](pruebas/paquetes.txt).
+Para una instalación nueva en Mac, el kit de referencia es `LAB-TAPED-1.0.0-RC1-macOS-Universal-AUfix.zip`. El VST3 de Windows conserva su entrega RC1. Comprueba los archivos con el manifiesto del paquete correspondiente. Los hashes históricos de RC1 y la variante archivada RC2 pertenecen a entregas distintas.
+
+Extrae la carpeta completa, cierra el DAW y conserva cualquier versión anterior fuera de las carpetas que explora el anfitrión. Consulta la [lista de entregables de Codex](rc1-aufix.md#identificación-de-la-entrega-privada).
 
 ## Mac · Intel y Apple Silicon
 
 Objetivo mínimo de compilación macOS 12. Los dos formatos llevan las arquitecturas x86_64 y arm64. La firma ad hoc permite comprobar la integridad local. La identidad del desarrollador y la notarización quedan pendientes.
 
-1. Abre `Instalar.command` para comprobar el paquete y copiar ambos formatos en tu cuenta. Te pedirá pulsar Intro antes de copiar y se detendrá si ya existe alguno.
-2. Si prefieres instalar solo un formato, abre Ir → Ir a la carpeta en Finder. Copia `LAB-TAPED.component` a `~/Library/Audio/Plug-Ins/Components/` para Logic Pro. Para un anfitrión VST3, copia `LAB-TAPED.vst3` a `~/Library/Audio/Plug-Ins/VST3/`.
+1. Sigue las instrucciones del kit AUfix para instalar ambos formatos en tu cuenta. Si ya hay una copia corregida y validada, consérvala.
+2. Para la instalación manual, abre Ir → Ir a la carpeta en Finder. Copia `LAB-TAPED.component` a `~/Library/Audio/Plug-Ins/Components/` para Logic Pro. Para un anfitrión VST3, copia `LAB-TAPED.vst3` a `~/Library/Audio/Plug-Ins/VST3/`.
 3. Con los dos formatos instalados, abre `Validar.command`. Anota dónde guarda el informe de integridad, auval y los dos anfitriones de prueba. Los ensayos se ejecutan sin reproducir audio por los monitores.
 4. Abre Logic Pro y revisa el Gestor de módulos. Localiza **VITLABCOD Audio Pro** y **LAB-TAPED**. Si no aparece, solicita un nuevo análisis del componente. Para la prueba VST3 utiliza un DAW que cargue VST3.
 

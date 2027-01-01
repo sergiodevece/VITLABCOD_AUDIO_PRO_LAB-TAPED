@@ -1,7 +1,9 @@
 # LAB-TAPED
 
 **Vintage Magnetic Tape Echo · VITLABCOD Audio Pro**  
-Designed by SerxDev · DSP-05 Miel · AU 1.0.1 RC2 · VST3 1.0.0 RC1 · 1 de enero de 2027
+Designed by SerxDev · DSP-05 Miel · 1 de enero de 2027
+
+**Referencia oficial para las pruebas de estudio · [LAB-TAPED 1.0.0 RC1 AUfix](docs/rc1-aufix.md)**
 
 Un eco de cinta con tres cabezales que pueden seguir relojes distintos. Uno puede repetir un slap a 95 ms, otro ir a corcheas y el tercero devolver señal a la cinta aunque su nivel de salida esté a cero. Hay previo de válvula, chorus, phaser, muelles y hasta un control para envejecer la cinta. En palabras de su diseñador, **una bestia parda**.
 
@@ -11,17 +13,17 @@ Un eco de cinta con tres cabezales que pueden seguir relojes distintos. Uno pued
 
 ## Estado de las pruebas
 
-[Informe de macOS y revisión del Audio Unit](docs/au-rc2.md). En el M5, el VST3 RC1 pasó las pruebas locales en arm64 y Rosetta. El AU RC1 procesó audio, pero auval rechazó siete selectores. La RC2 corrige las conversiones de texto del AU y el manejo de los búferes. Falta repetir auval y probar en Logic.
+El Audio Unit corregido superó `auval` en un Apple M5, tanto en arm64 nativo como en x86_64 mediante Rosetta. Codex verificó **94/94 parámetros y 75/75 conversiones de texto**. Las 17 escenas conservan el sonido de DSP-05 Miel. La comparación con la RC1 original dio diferencia de pico y RMS cero en 9.792.000 muestras por arquitectura.
 
-| Formato | Arquitecturas del paquete | Situación |
+| Formato | Versión de referencia | Resultado y siguiente prueba |
 |---|---|---|
-| AUv2 para macOS | Apple Silicon e Intel, Universal 2 | RC2 compilada. Pendientes validación de Apple y Logic Pro |
-| VST3 para macOS | Apple Silicon e Intel, Universal 2 | RC1 probada en anfitriones de ensayo del Mac. Quedan DAW e Intel físico |
-| VST3 para Windows | x86-64 | Compilado. Pendiente carga y prueba de WebView2 en Windows |
+| AUv2 macOS Universal 2 | **1.0.0 RC1 AUfix** | Instalado y validado en el M5. Pendientes escucha en Logic Pro e Intel físico |
+| VST3 macOS Universal 2 | 1.0.0 RC1, sin cambios | Superó los ensayos locales en el M5. Pendientes DAW e Intel físico |
+| VST3 Windows x64 | 1.0.0 RC1, sin cambios | Compilado. Pendientes carga, audio e interfaz en Windows |
 
-Se han verificado las estructuras de los tres paquetes, sus identificadores y sus recursos. La compilación se realizó desde Linux. La versión Mac lleva firma ad hoc sin notarizar y el plugin para Windows carece de firma Authenticode. Las descargas de prueba, el código, las sesiones y los audios se conservan en privado.
+Quedan **18 avisos de búferes** sin bloqueo. Las 24 pruebas adicionales de equivalencia de audio por arquitectura pasaron. La firma de distribución con Developer ID y la notarización siguen pendientes.
 
-**Referencia sonora aprobada.** Las 17 escenas del motor integrado y del renderizador C++ de Miel coincidieron muestra a muestra en Linux a 48 kHz. La comprobación de las versiones nativas en un estudio continúa abierta.
+El [informe de RC1 AUfix](docs/rc1-aufix.md) identifica la entrega privada validada y el alcance de las pruebas. El código, los paquetes, las sesiones y los registros originales se conservan en privado.
 
 ## Escucha en tres pasos
 
@@ -33,13 +35,13 @@ Se han verificado las estructuras de los tres paquetes, sus identificadores y su
 
 | Documento | Contenido |
 |---|---|
-| [Actualización del AU](docs/au-rc2.md) | Informe del Mac, corrección RC2 y pasos de revalidación |
-| [Instalación de RC1](docs/instalacion.md) | Rutas por sistema, comprobaciones, incidencias y retirada |
+| [RC1 AUfix · Referencia oficial](docs/rc1-aufix.md) | Resultados de Codex en macOS, equivalencia de audio y avisos abiertos |
+| [Instalación de RC1 AUfix](docs/instalacion.md) | Rutas por sistema, comprobaciones, incidencias y retirada |
 | [Guía de estudio](docs/guia.md) | Seis paneles, 17 escenas, controles de directo, MIDI y modos mono |
 | [Arquitectura](docs/arquitectura.md) | Recorrido de señal, integración del motor y cambios frente al banco de escucha |
 | [Parámetros](docs/parametros.md) | Los 94 identificadores, unidades, límites y valores iniciales |
 | [Validación](docs/validacion.md) | Resultados con registros de prueba y protocolo para Mac y Windows |
-| [Historial](CHANGELOG.md) | Del eco de tres cabezales al primer corte nativo |
+| [Historial](CHANGELOG.md) | Evolución del eco y archivo de la alternativa RC2 |
 | [Propuesta de eco compacto](docs/propuestas/eco-compacto.md) | Idea registrada para otra herramienta de cinco o seis potes |
 
 © 2027 SerxDev · VITLABCOD Audio Pro. La documentación y las imágenes describen el producto. Las licencias de los componentes de terceros acompañan a los paquetes correspondientes.

@@ -1,6 +1,6 @@
-# Audio Unit 1.0.1 RC2 · Corrección de selectores y búferes
+# Archivo · Audio Unit 1.0.1 RC2
 
-**1 de enero de 2027 · Pendiente de repetir auval en el Mac**
+**Alternativa archivada el 1 de enero de 2027.** La [referencia oficial es RC1 AUfix](rc1-aufix.md), validada por Codex en macOS. El diagnóstico inicial que sigue corresponde a la RC1 previa a AUfix. Los ensayos simulados de esta página pertenecen a la propuesta RC2.
 
 La revisión se limita al adaptador AUv2 y su comprobador. El motor DSP-05, la interfaz Miel, los 94 identificadores de parámetros y las 17 escenas se conservan. Ambos VST3 siguen en 1.0.0 RC1.
 
@@ -47,12 +47,8 @@ Había además 18 avisos de memoria por ejecución de auval en la RC1. La compro
 
 [Resultados de regresión y estructura del paquete](pruebas/au-rc2-linux.txt)
 
-## Instalación y aceptación pendientes
+## Identificación histórica
 
-Se mantiene `com.vitlabcod.LABTAPED.au` y el código `aufx Tp05 VtLC`. La versión de registro sube a 65537 para distinguirla de la RC1. El kit privado incluye los scripts `Actualizar-AU.command` y `Validar-AU.command`. El primero respalda el AU de la RC1 y se detiene si encuentra una corrección local distinta. El segundo guarda el informe de cada arquitectura en una carpeta de registros de usuario. Ambos conservan la configuración de seguridad de macOS.
+Esta variante conservaba `com.vitlabcod.LABTAPED.au` y `aufx Tp05 VtLC` con versión de registro 65537. Sus cambios de memoria compartida y sus pruebas simuladas pertenecen exclusivamente a la alternativa archivada. Para las pruebas de estudio se conserva el AUfix instalado.
 
-1. Verificar los hashes y codesign en el Mac. Comprobar que el AU cargado sea la compilación en evaluación.
-2. Ejecutar `auval -v aufx Tp05 VtLC` y `check-au` en arm64 y x86_64 con Rosetta. Guardar la salida completa y revisar expresamente los avisos de búferes, incluso con resultado satisfactorio.
-3. En una copia de una sesión anterior, abrir el AU en Logic, revisar los siete menús, probar mono y estéreo, automatizar y volver a abrir. Completar la escucha antes de aprobar la versión.
-
-El estado de la RC2 y el de otras correcciones locales se registran por separado. [Historial](../CHANGELOG.md) · [Pruebas iniciales](validacion.md) · [Portada](../README.md)
+[Referencia oficial](rc1-aufix.md) · [Historial](../CHANGELOG.md) · [Portada](../README.md)

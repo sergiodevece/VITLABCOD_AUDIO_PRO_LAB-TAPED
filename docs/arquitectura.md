@@ -37,6 +37,8 @@ El DSP es C++17. Cada instancia tiene su memoria de cinta y su estado. Los seis 
 
 ## Contrato de la RC1
 
+La [referencia oficial RC1 AUfix](rc1-aufix.md) incorpora la corrección del adaptador AUv2 en `au/Unit.cpp`. El cambio conserva el motor, las escenas, el frontal y los VST3.
+
 - Se aceptan 44,1, 48, 88,2 y 96 kHz. Buses 1→1, 1→2 y 2→2. La disponibilidad de 1→2 en un insert depende del anfitrión. La suma mono es la media de L y R.
 - La mezcla es lineal con suavizado de aproximadamente 5 ms. A 0 % pasa la rama seca y a 100 % queda el retorno. El bypass interno deja pasar la señal seca mientras el motor continúa procesando.
 - Latencia declarada de cero muestras. Los tiempos de retardo y la espera de la lectura inversa son parte del efecto. Se anuncian 60 s de cola al DAW. Freeze y la autooscilación pueden prolongarse más. Para capturarlos conviene grabar el retorno durante el tiempo deseado.
@@ -58,7 +60,8 @@ El DAW se encarga de reproducir, grabar, exportar, enrutar MIDI y automatizar. L
 | AU | `aufx Tp05 VtLC` · `com.vitlabcod.LABTAPED.au` |
 | VST3 | `56355450874742CE83745669744C4305` · Fx / Delay |
 | VST3 macOS | `com.vitlabcod.LABTAPED.vst3` |
-| Versión de binario | 1.0.0 · AU 65536 |
+| Referencia oficial | 1.0.0 RC1 AUfix · VST3 RC1 sin cambios |
+| Versión de registro de la RC1 original | AU 65536 |
 | Interfaces | [Steinberg VST3](https://github.com/steinbergmedia/vst3_pluginterfaces/commit/4f547e8e102b47de4a8b8aaf343c73b700786372), licencia MIT |
 | Cargador de Windows | [Microsoft WebView2 Loader](https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.3856.49) x64, 1.0.3856.49 |
 
