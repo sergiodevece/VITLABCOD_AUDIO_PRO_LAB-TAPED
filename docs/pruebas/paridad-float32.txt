@@ -1,0 +1,21 @@
+LAB-TAPED · Referencia C++ de Miel frente a Engine nativo · 48 kHz
+Solo eco float32 estéreo · sin atenuación, fundido ni cuantización PCM24
+582621 cuadros por escena · 8 s de silencio final · BPM del host 0
+Escena  1 · idéntica · peakWrite=0.434918 clips=0 faults=0
+Escena  2 · idéntica · peakWrite=0.486859 clips=0 faults=0
+Escena  3 · idéntica · peakWrite=0.481040 clips=0 faults=0
+Escena  4 · idéntica · peakWrite=0.403634 clips=0 faults=0
+Escena  5 · idéntica · peakWrite=0.522627 clips=0 faults=0
+Escena  6 · idéntica · peakWrite=0.427762 clips=0 faults=0
+Escena  7 · idéntica · peakWrite=0.432443 clips=0 faults=0
+Escena  8 · idéntica · peakWrite=0.432481 clips=0 faults=0
+Escena  9 · idéntica · peakWrite=0.435265 clips=0 faults=0
+Escena 10 · idéntica · peakWrite=0.410173 clips=0 faults=0
+Escena 11 · idéntica · peakWrite=0.430212 clips=0 faults=0
+Escena 12 · idéntica · peakWrite=0.433586 clips=0 faults=0
+Escena 13 · idéntica · peakWrite=0.429172 clips=0 faults=0
+Escena 14 · idéntica · peakWrite=0.519568 clips=0 faults=0
+Escena 15 · idéntica · peakWrite=0.441085 clips=0 faults=0
+Escena 16 · idéntica · peakWrite=0.431906 clips=0 faults=0
+Escena 17 · idéntica · peakWrite=0.458318 clips=0 faults=0
+17/17 escenas idénticas byte a byte · 19809114 muestras comparadas

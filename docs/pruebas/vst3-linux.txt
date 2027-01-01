@@ -1,0 +1,15 @@
+VITLABCOD Audio Pro / LAB-TAPED / 1.0.0 / VST 3.8.1
+PASS 94 parameters, M32 CC14-21, state recall and partial stream rejection
+PASS 44100 Hz 1->1 in place, tail 0.0058653247, side 0, bypass offsets 31/99, flush
+PASS 44100 Hz 1->2 in place, tail 0.014039686, side 0.91409057, bypass offsets 31/99, flush
+PASS 44100 Hz 2->2 in place, tail 0.011659789, side 0.99376076, bypass offsets 31/99, flush
+PASS 48000 Hz 1->1 in place, tail 0.0058424166, side 0, bypass offsets 31/99, flush
+PASS 48000 Hz 1->2 in place, tail 0.013966068, side 0.94976397, bypass offsets 31/99, flush
+PASS 48000 Hz 2->2 in place, tail 0.011453225, side 1.0326061, bypass offsets 31/99, flush
+PASS 88200 Hz 1->1 in place, tail 0.00544668, side 0, bypass offsets 31/99, flush
+PASS 88200 Hz 1->2 in place, tail 0.01308753, side 1.1796538, bypass offsets 31/99, flush
+PASS 88200 Hz 2->2 in place, tail 0.010116145, side 1.2894619, bypass offsets 31/99, flush
+PASS 96000 Hz 1->1 in place, tail 0.0052548313, side 0, bypass offsets 31/99, flush
+PASS 96000 Hz 1->2 in place, tail 0.012629806, side 1.2042651, bypass offsets 31/99, flush
+PASS 96000 Hz 2->2 in place, tail 0.0096866244, side 1.3177167, bypass offsets 31/99, flush
+PASS VST3 ABI, 416241 assertions, no DAW

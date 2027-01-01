@@ -1,0 +1,23 @@
+LAB-TAPED · Engine nativo frente a 17 WAV PCM24 del AudioWorklet DSP-05
+48 kHz · 198621 cuadros + 384000 de silencio = 582621 por escena
+Solo eco · BPM del host 0 · ganancia 0,5 y fundido coseno de 100 ms solo en la comparación
+1→2 a 128 cuadros y 2→2 a 509 cuadros · entrada idéntica en ambos canales
+Escena    Pico dBFS     RMS dBFS    Error absoluto máximo   Rutas idénticas
+   1       -142.291     -149.290       7.681484099e-08           sí   OK
+   2       -135.914     -148.745       1.600675721e-07           sí   OK
+   3       -142.517     -150.636       7.484048496e-08           sí   OK
+   4       -142.562     -149.342       7.445470285e-08           sí   OK
+   5       -139.634     -149.316       1.043009075e-07           sí   OK
+   6       -139.809     -149.264       1.022258391e-07           sí   OK
+   7       -140.007     -150.549       9.992274356e-08           sí   OK
+   8       -141.616     -150.671       8.302498568e-08           sí   OK
+   9       -140.451     -150.789       9.494294772e-08           sí   OK
+  10       -142.466     -149.300       7.528558397e-08           sí   OK
+  11       -139.698     -149.239       1.035437402e-07           sí   OK
+  12       -140.327     -149.242       9.630943508e-08           sí   OK
+  13       -137.514     -149.358       1.331330556e-07           sí   OK
+  14       -140.722     -149.907       9.202527527e-08           sí   OK
+  15       -139.642     -149.223       1.042077846e-07           sí   OK
+  16       -139.474     -149.243       1.062463326e-07           sí   OK
+  17       -141.505     -149.261       8.408899558e-08           sí   OK
+17/17 escenas · límite 2.0e-06 · peor pico -135.914 dBFS · peor RMS -148.745 dBFS

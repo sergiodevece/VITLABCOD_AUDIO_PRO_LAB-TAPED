@@ -1,0 +1,27 @@
+Pedalboard 0.9.26 LAB-TAPED 94 parameters
+PASS parameter change and preset recall
+PASS 44100 Hz, 1 ch, block 64, echo and exact bypass
+PASS 44100 Hz, 1 ch, block 511, echo and exact bypass
+PASS 44100 Hz, 1 ch, block 1024, echo and exact bypass
+PASS 44100 Hz, 2 ch, block 64, echo and exact bypass
+PASS 44100 Hz, 2 ch, block 511, echo and exact bypass
+PASS 44100 Hz, 2 ch, block 1024, echo and exact bypass
+PASS 48000 Hz, 1 ch, block 64, echo and exact bypass
+PASS 48000 Hz, 1 ch, block 511, echo and exact bypass
+PASS 48000 Hz, 1 ch, block 1024, echo and exact bypass
+PASS 48000 Hz, 2 ch, block 64, echo and exact bypass
+PASS 48000 Hz, 2 ch, block 511, echo and exact bypass
+PASS 48000 Hz, 2 ch, block 1024, echo and exact bypass
+PASS 88200 Hz, 1 ch, block 64, echo and exact bypass
+PASS 88200 Hz, 1 ch, block 511, echo and exact bypass
+PASS 88200 Hz, 1 ch, block 1024, echo and exact bypass
+PASS 88200 Hz, 2 ch, block 64, echo and exact bypass
+PASS 88200 Hz, 2 ch, block 511, echo and exact bypass
+PASS 88200 Hz, 2 ch, block 1024, echo and exact bypass
+PASS 96000 Hz, 1 ch, block 64, echo and exact bypass
+PASS 96000 Hz, 1 ch, block 511, echo and exact bypass
+PASS 96000 Hz, 1 ch, block 1024, echo and exact bypass
+PASS 96000 Hz, 2 ch, block 64, echo and exact bypass
+PASS 96000 Hz, 2 ch, block 511, echo and exact bypass
+PASS 96000 Hz, 2 ch, block 1024, echo and exact bypass
+PASS 24 configurations, no editor attached

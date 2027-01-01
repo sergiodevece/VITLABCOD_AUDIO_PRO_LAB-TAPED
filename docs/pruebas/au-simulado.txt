@@ -1,0 +1,15 @@
+LAB-TAPED AUv2 · Host simulado en Linux con FakeCF. Sin auval ni Logic.
+PASS · 94 parámetros, 17 escenas, nombres, tres rutas, automatización, estado, bloque no válido y disparadores no reproducidos.
+PASS · 44100 Hz, 1 → 1, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 44100 Hz, 1 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 44100 Hz, 2 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 48000 Hz, 1 → 1, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 48000 Hz, 1 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 48000 Hz, 2 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 88200 Hz, 1 → 1, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 88200 Hz, 1 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 88200 Hz, 2 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 96000 Hz, 1 → 1, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 96000 Hz, 1 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 96000 Hz, 2 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 132 solicitudes de entrada. Estéreo → mono rechazado. Cierre del componente.

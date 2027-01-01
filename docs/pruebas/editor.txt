@@ -1,0 +1,11 @@
+Chromium · Playwright · mensajes simulados de WKWebView y WebView2
+Formato de las medidas [altura del panel, altura total, anchura escalada, potes en el DOM].
+Los controles repetidos de Performance comparten parámetros con los demás paneles.
+heads [445, 1121, 794.290771484375, 74]
+tape [444, 1120, 795, 74]
+fx [444, 1120, 795, 74]
+mechanism [444, 1120, 795, 74]
+circuits [444, 1120, 795, 74]
+performance [444, 1120, 795, 74]
+webkit PASS 17 scenes / route / host bpm / panic / gestures
+chrome PASS 17 scenes / route / host bpm / panic / gestures

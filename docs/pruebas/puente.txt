@@ -1,0 +1,7 @@
+PASS wire: 17 scenes x 94 params, 103 UI values, gestures, clamps, malformed inputs and oversized batch.
+PASS 103 numeric UI values, channel counts, sample rate, meters, invalid value handling and tempo.
+WebView2Loader.dll eb5335edeaa6f2122c044e82aab2351dc8c9b4e0fe5e578c71922fb61be285e7
+PE32+ x64 1.0.3856.49
+Authenticode OK
+CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, ST=Washington, C=US
+CN=Microsoft Code Signing PCA 2011, O=Microsoft Corporation, L=Redmond, ST=Washington, C=US

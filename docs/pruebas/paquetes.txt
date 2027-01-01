@@ -1,0 +1,10 @@
+OK LAB-TAPED.component · x86_64 · 28 páginas SHA-256 · ad hoc sin CMS · _TapedFactory
+OK LAB-TAPED.component · arm64 · 34 páginas SHA-256 · ad hoc sin CMS · _TapedFactory
+OK com.vitlabcod.LABTAPED.au · 1 recursos sellados · SHA-256 a6d5a3ad526ea7052975009e9596e5a43a054682b25985318e8c384b17ddcbef
+OK LAB-TAPED.vst3 · x86_64 · 28 páginas SHA-256 · ad hoc sin CMS · _GetPluginFactory, _bundleEntry, _bundleExit
+OK LAB-TAPED.vst3 · arm64 · 33 páginas SHA-256 · ad hoc sin CMS · _GetPluginFactory, _bundleEntry, _bundleExit
+OK com.vitlabcod.LABTAPED.vst3 · 2 recursos sellados · SHA-256 26d25b6a6b0c194b7a50f5211de130324d3e8562da6103866c6f87d88fb66f11
+OK LAB-TAPED.vst3 · PE32+ x64 · ExitDll, GetPluginFactory, InitDll · SHA-256 ed9e453792b2c4ce4de8dbbc52ade00982d8ad0810b37f5ce614b52da6d15b30
+OK WebView2Loader.dll · PE32+ x64 · SHA-256 eb5335edeaa6f2122c044e82aab2351dc8c9b4e0fe5e578c71922fb61be285e7
+OK Editor.html · 2391575 bytes · SHA-256 b3485a2abbd5ed92cc2dc4e7443732320324db9b11d0d403910fcd4a6db71fc5
+PASS · verificación estática de 3 paquetes · sin ejecutar plugins
