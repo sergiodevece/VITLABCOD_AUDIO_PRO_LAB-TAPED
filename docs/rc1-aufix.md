@@ -1,8 +1,8 @@
 # LAB-TAPED 1.0.0 RC1 AUfix
 
-**Referencia oficial para las pruebas de estudio · 1 de enero de 2027**
+**Referencia anterior · 1 de enero de 2027** · [Referencia oficial 1.0.1 UI01](ui01.md)
 
-El AUv2 corregido está instalado y validado en el Mac de pruebas. **No hace falta reinstalarlo.** El kit de macOS incluye ese AU y el VST3 de la RC1 original. La [variante AU 1.0.1 RC2](au-rc2.md) queda archivada como alternativa.
+Codex validó este AUv2 en el Mac de pruebas antes de instalar UI01. El kit histórico de macOS incluye ese AU y el VST3 de la RC1 original. La [variante AU 1.0.1 RC2](au-rc2.md) queda archivada como alternativa.
 
 ## Validación de Codex en macOS
 
@@ -45,18 +45,18 @@ Las cifras expresan la diferencia entre señales. El [ensayo previo en Linux fre
 ## Seguimiento
 
 - **Búferes.** Persisten 18 avisos de gestión de memoria. Las 24 pruebas adicionales de equivalencia por arquitectura pasaron. La incidencia queda abierta como observación técnica para una revisión posterior.
-- **Estudio.** Quedan pendientes la escucha y la validación en Logic Pro, incluida la recuperación de una sesión. El [protocolo de estudio](validacion.md#protocolo-de-aceptación-en-estudio) recoge las comprobaciones.
+- **Estudio.** Las pruebas en Logic Pro motivaron el ajuste del editor y el control proporcional de los tiempos locales. La [aprobación en Logic Pro](ui01.md#validación-en-logic-pro) corresponde a UI01.
 - **Compatibilidad y distribución.** Quedan pendientes los ensayos en Intel físico, la validación del VST3 en Windows y la distribución de macOS con Developer ID y notarización.
 
 ## Identificación de la entrega privada
 
 | Contenido | Archivo |
 |---|---|
-| Kit macOS Universal de referencia | `LAB-TAPED-1.0.0-RC1-macOS-Universal-AUfix.zip` |
+| Kit macOS Universal de RC1 AUfix | `LAB-TAPED-1.0.0-RC1-macOS-Universal-AUfix.zip` |
 | Componente AUv2 corregido | `LAB-TAPED-RC1-AUv2-corregido.zip` |
 | Parche del adaptador | `LAB-TAPED-RC1-AUv2.patch` |
 | Evidencias y registros de validación | `LAB-TAPED-RC1-AUv2-Evidencias.zip` |
 
-Los hashes publicados para la [RC1 original](pruebas/paquetes.txt) preceden a la corrección del AU. Para verificar la entrega oficial se debe usar el manifiesto del kit AUfix correspondiente.
+Los hashes publicados para la [RC1 original](pruebas/paquetes.txt) preceden a la corrección del AU. Para verificar esta entrega histórica se debe usar el manifiesto del kit AUfix correspondiente.
 
 [Instalación](instalacion.md) · [Historial](../CHANGELOG.md) · [Portada](../README.md)

@@ -1,6 +1,6 @@
 # Archivo · Audio Unit 1.0.1 RC2
 
-**Alternativa archivada el 1 de enero de 2027.** La [referencia oficial es RC1 AUfix](rc1-aufix.md), validada por Codex en macOS. El diagnóstico inicial que sigue corresponde a la RC1 previa a AUfix. Los ensayos simulados de esta página pertenecen a la propuesta RC2.
+**Alternativa archivada el 1 de enero de 2027.** La [referencia oficial 1.0.1 UI01](ui01.md) deriva de [RC1 AUfix](rc1-aufix.md). El diagnóstico inicial que sigue corresponde a la RC1 previa a AUfix. Los ensayos simulados de esta página pertenecen a la propuesta RC2.
 
 La revisión se limita al adaptador AUv2 y su comprobador. El motor DSP-05, la interfaz Miel, los 94 identificadores de parámetros y las 17 escenas se conservan. Ambos VST3 siguen en 1.0.0 RC1.
 
@@ -49,6 +49,6 @@ Había además 18 avisos de memoria por ejecución de auval en la RC1. La compro
 
 ## Identificación histórica
 
-Esta variante conservaba `com.vitlabcod.LABTAPED.au` y `aufx Tp05 VtLC` con versión de registro 65537. Sus cambios de memoria compartida y sus pruebas simuladas pertenecen exclusivamente a la alternativa archivada. Para las pruebas de estudio se conserva el AUfix instalado.
+Esta variante conservaba `com.vitlabcod.LABTAPED.au` y `aufx Tp05 VtLC` con versión de registro 65537. Sus cambios de memoria compartida y sus pruebas simuladas pertenecen exclusivamente a la alternativa archivada. UI01 comparte el número de registro 65537. Identifica cada entrega por su nombre completo y los archivos del kit correspondiente.
 
-[Referencia oficial](rc1-aufix.md) · [Historial](../CHANGELOG.md) · [Portada](../README.md)
+[Referencia oficial](ui01.md) · [Historial](../CHANGELOG.md) · [Portada](../README.md)

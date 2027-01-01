@@ -1,4 +1,4 @@
-# Parámetros de anfitrión · RC1
+# Parámetros de anfitrión · 1.0.1 UI01
 
 Los valores iniciales corresponden a **11 · A mano**. Se indican unidades físicas. VST3 recibe valores normalizados y AU utiliza el valor físico. Los nombres reproducen los del adaptador.
 
@@ -103,7 +103,8 @@ Los valores iniciales corresponden a **11 · A mano**. Se indican unidades físi
 
 - Cinta 0, 1 y 2 elige Studio, Vintage y Forgotten, respectivamente.
 - En los interruptores, 0 desactiva y 1 activa. Para los efectos, Ruta 0 apaga, 1 coloca en PRE y 2 en POST. Para Cambio de tiempo, 0 corresponde a Cinta, 1 a Digital y 2 a Mecánico.
-- Los tiempos locales 61–63 usan 0 para seguir el tiempo de Cinta. El rango independiente empieza en 10 ms. SYNC tiene prioridad si está activo.
+- TIEMPO (ID 1) actúa sobre los cabezales en FREE. Los tiempos locales 61–63 usan 0 para seguir la división fija de CINTA. En LOCAL guardan la base introducida, entre 10 y 3.000 ms. Mover el maestro cambia la lectura efectiva sin reescribir los IDs 61–63.
+- Cada cabezal guarda su propia referencia del maestro en el estado del plugin. Los 94 parámetros del plugin conservan sus identificadores. SYNC tiene prioridad. TRIM (22–24) se aplica una sola vez tras determinar la base. [Ejemplo en la escena 11](ui01.md#tiempo-maestro-en-la-escena-11)
 - Los índices de división del 0 al 20 siguen este orden. 1/64T, 1/64, 1/32T, 1/64D, 1/32, 1/16T, 1/32D, 1/16, 1/8T, 1/16D, 1/8, 1/4T, 3/16, 1/4, 1/2T, 1/4D, 1/2, 1/1T, 1/2D, 1/1 y 1/1D. T indica tresillo y D indica puntillo.
 - Splice Trigger y Panic usan contadores. El cambio de valor dispara la acción. Evita dibujar rampas en estos controles. En el frontal, PANIC también desactiva Tape Stop y Freeze.
 

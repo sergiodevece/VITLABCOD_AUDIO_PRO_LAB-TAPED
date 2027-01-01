@@ -3,45 +3,45 @@
 **Vintage Magnetic Tape Echo · VITLABCOD Audio Pro**  
 Designed by SerxDev · DSP-05 Miel · 1 de enero de 2027
 
-**Referencia oficial para las pruebas de estudio · [LAB-TAPED 1.0.0 RC1 AUfix](docs/rc1-aufix.md)**
+**[1.0.1 UI01 · Referencia oficial congelada](docs/ui01.md)** · [Informe de Codex (PDF)](docs/pruebas/LAB-TAPED-1.0.1-UI01-Informe-publico.pdf) · [Validación en Logic Pro](docs/ui01.md#validación-en-logic-pro)
 
-Un eco de cinta con tres cabezales que pueden seguir relojes distintos. Uno puede repetir un slap a 95 ms, otro ir a corcheas y el tercero devolver señal a la cinta aunque su nivel de salida esté a cero. Hay previo de válvula, chorus, phaser, muelles y hasta un control para envejecer la cinta. En palabras de su diseñador, **una bestia parda**.
+Un eco de cinta con tres cabezales. Puedes colocar un slap a 95 ms, abrir dos repeticiones a 235 y 410 ms y estirar las tres con un solo pote. También puedes dejar un cabezal a corcheas mientras los otros dos siguen tu mano. Cada uno tiene panorama, filtros, modulación y envío al lazo de realimentación.
 
-![LAB-TAPED con los tres cabezales independientes, potenciómetros Miel y placa Metal](docs/img/heads.jpg)
+![LAB-TAPED 1.0.1 UI01 con los tres cabezales en FREE y LOCAL, acabado Miel y placa Metal](docs/img/ui01-cabezales.jpg)
 
-*Frontal de la candidata nativa, escena 11 «A mano». Captura del editor local conectado a un anfitrión de prueba simulado. Los indicadores y el tempo de esta imagen proceden del ensayo visual.*
+*Escena 11 «A mano». Captura de Codex en WKWebView con señal de control simulada. [Antes y después del ajuste de ventana](docs/ui01.md#comparativa-del-editor).*
 
-## Estado de las pruebas
+## Aprobación en estudio
 
-El Audio Unit corregido superó `auval` en un Apple M5, tanto en arm64 nativo como en x86_64 mediante Rosetta. Codex verificó **94/94 parámetros y 75/75 conversiones de texto**. Las 17 escenas conservan el sonido de DSP-05 Miel. La comparación con la RC1 original dio diferencia de pico y RMS cero en 9.792.000 muestras por arquitectura.
+SerxDev probó el Audio Unit en **Logic Pro** y confirmó que el rack ocupa la ventana sin franjas negras, los tres cabezales conservan el ritmo relativo al mover TIEMPO y los barridos con realimentación alta responden como buscaba. Tras la escucha eligió LAB-TAPED como su delay de cinta habitual.
 
-| Formato | Versión de referencia | Resultado y siguiente prueba |
-|---|---|---|
-| AUv2 macOS Universal 2 | **1.0.0 RC1 AUfix** | Instalado y validado en el M5. Pendientes escucha en Logic Pro e Intel físico |
-| VST3 macOS Universal 2 | 1.0.0 RC1, sin cambios | Superó los ensayos locales en el M5. Pendientes DAW e Intel físico |
-| VST3 Windows x64 | 1.0.0 RC1, sin cambios | Compilado. Pendientes carga, audio e interfaz en Windows |
+Codex comprobó que las **17 escenas** conservan el audio inicial de [RC1 AUfix](docs/rc1-aufix.md) bit a bit. UI01 mantiene los **94 parámetros** y añade al estado del plugin las tres referencias de tiempo. [Guarda una copia de los proyectos RC1 antes de actualizarlos](docs/instalacion.md#proyectos-de-rc1).
 
-Quedan **18 avisos de búferes** sin bloqueo. Las 24 pruebas adicionales de equivalencia de audio por arquitectura pasaron. La firma de distribución con Developer ID y la notarización siguen pendientes.
+| Formato 1.0.1 UI01 | Alcance de la validación |
+|---|---|
+| AUv2 macOS Universal | Aprobado en Logic Pro en Apple Silicon. `auval` superado en arm64 y x86_64 mediante Rosetta. |
+| VST3 macOS Universal | 12/12 combinaciones por arquitectura en el anfitrión de prueba. Pendiente de prueba en un DAW VST3. |
+| VST3 Windows x64 | Compilado e inspeccionado. Pendientes carga, audio y editor en Windows. |
 
-El [informe de RC1 AUfix](docs/rc1-aufix.md) identifica la entrega privada validada y el alcance de las pruebas. El código, los paquetes, las sesiones y los registros originales se conservan en privado.
+La referencia corresponde al uso en estudio. El código y los paquetes siguen en privado. La [matriz de validación](docs/validacion.md) detalla los avisos del AU, el alcance por plataforma y lo que queda para distribución.
 
 ## Escucha en tres pasos
 
-1. Empieza con el monitor bajo. Carga **11 · A mano** en mono → estéreo. Escucha cómo se separan los tres tiempos de 95, 235 y 410 ms.
-2. Prueba **03 · Cabezal fantasma**. Baja el envío FB Send del primer cabezal y escucha el cambio en las repeticiones posteriores.
+1. Empieza con el monitor bajo. Carga **11 · A mano** en mono → estéreo. Mueve **TIEMPO** de 388 a 776 ms y vuelve a 388. Escucha cómo cambia la duración del patrón manteniendo su forma.
+2. Prueba **03 · Cabezal fantasma**. Baja FB Send del primer cabezal y escucha el cambio en las repeticiones posteriores.
 3. En **17 · La bestia**, alterna Reverse y Freeze desde Performance. **PANIC** vacía la cinta desde el frontal. El transporte y la señal seca siguen bajo el control del DAW.
 
 ## Documentación
 
 | Documento | Contenido |
 |---|---|
-| [RC1 AUfix · Referencia oficial](docs/rc1-aufix.md) | Resultados de Codex en macOS, equivalencia de audio y avisos abiertos |
-| [Instalación de RC1 AUfix](docs/instalacion.md) | Rutas por sistema, comprobaciones, incidencias y retirada |
+| [Acta de 1.0.1 UI01](docs/ui01.md) | Aprobación de SerxDev, comparativa visual, tiempos medidos e informe de Codex |
+| [Instalación](docs/instalacion.md) | Identificación del kit, migración de proyectos y reversión |
 | [Guía de estudio](docs/guia.md) | Seis paneles, 17 escenas, controles de directo, MIDI y modos mono |
-| [Arquitectura](docs/arquitectura.md) | Recorrido de señal, integración del motor y cambios frente al banco de escucha |
+| [Arquitectura](docs/arquitectura.md) | Recorrido de señal, tiempo maestro e integración del motor |
 | [Parámetros](docs/parametros.md) | Los 94 identificadores, unidades, límites y valores iniciales |
-| [Validación](docs/validacion.md) | Resultados con registros de prueba y protocolo para Mac y Windows |
-| [Historial](CHANGELOG.md) | Evolución del eco y archivo de la alternativa RC2 |
+| [Validación](docs/validacion.md) | Resultados técnicos, pruebas de estudio y antecedentes |
+| [Historial](CHANGELOG.md) | Evolución del eco, RC1 AUfix y alternativa RC2 archivada |
 | [Propuesta de eco compacto](docs/propuestas/eco-compacto.md) | Idea registrada para otra herramienta de cinco o seis potes |
 
 © 2027 SerxDev · VITLABCOD Audio Pro. La documentación y las imágenes describen el producto. Las licencias de los componentes de terceros acompañan a los paquetes correspondientes.

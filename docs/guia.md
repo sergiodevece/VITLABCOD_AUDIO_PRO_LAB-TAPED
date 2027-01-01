@@ -1,14 +1,14 @@
-# Guía de estudio · DSP-05 Miel
+# Guía de estudio · LAB-TAPED 1.0.1 UI01 · DSP-05 Miel
 
 Empieza a volumen bajo. Con realimentación alta, la cinta puede seguir sonando aunque termine la frase. Para interrumpir una acumulación, baja Feedback y pulsa **PANIC** en el frontal. El botón vacía los retardos y los efectos, suelta Freeze y Tape Stop y deja entrar la señal siguiente. Si la pista continúa sonando, volverá a alimentar la cinta.
 
 ## 1 · Cinta
 
-![Panel Cinta](img/tape.jpg)
+![Panel Cinta de UI01 con los tres tiempos locales](img/ui01-cinta.jpg)
 
 Elige **Studio** para conservar definición y margen, **Vintage** para redondear las repeticiones de forma progresiva y **Forgotten** para introducir pérdidas de contacto y fluctuaciones. Compara los tres con la escena 05 y Flutter a cero.
 
-**Tiempo** manda sobre los cabezales que estén en FREE y vinculados a Cinta. En **11 · A mano** los tres tiempos son locales. Para oír el mando general, entra en Cabezales y pulsa LOCAL en uno de ellos. El botón pasará a indicar CINTA.
+**TIEMPO** es el mando maestro de los cabezales en FREE. Prueba **11 · A mano** sin cambiar los botones LOCAL. Parte de 388 ms y sube a 776 ms. Las repeticiones de 95, 235 y 410 ms pasan a 190, 470 y 820 ms. Vuelve a 388 ms para recuperar la figura original. Los cabezales en SYNC continúan siguiendo los BPM.
 
 Feedback va de 0 a 120 %. En la escena 02, prueba el recorrido entre el 55 y el 65 % a nivel de monitor reducido. El punto de autooscilación cambia según los envíos, los filtros, el tipo de cinta y la entrada. Saturación colorea la grabación. Wow mueve lentamente la afinación y Flutter introduce variaciones rápidas. Edad y Desgaste modifican el estado de la cinta. Apertura regula la anchura del retorno y Ducking atenúa el eco cuando entra señal.
 
@@ -16,10 +16,11 @@ En un envío auxiliar, pon **Mezcla al 100 %** y regula la cantidad desde la mes
 
 ## 2 · Cabezales
 
-![Panel de cabezales con acabado Miel](img/heads.jpg)
+![Panel de cabezales de UI01 con acabado Miel](img/ui01-cabezales.jpg)
 
 - **I, II y III** activan los cabezales. Nivel regula cuánto se oye. FB Send regula cuánto vuelve a grabarse. El panorama se ajusta por separado.
-- **FREE + LOCAL** admite de 10 a 3.000 ms. Arrastra la corredera de ms o escribe la cifra y pulsa Intro. Con **CINTA** los tiempos base son un tercio, dos tercios y el total del tiempo general.
+- **FREE + LOCAL** admite de 10 a 3.000 ms. Arrastra la corredera de ms o escribe la cifra y pulsa Intro. El cabezal toma la posición actual del maestro como nueva referencia. Los otros dos mantienen la suya. Si un tiempo alcanza su límite, recuperará su proporción al volver al rango.
+- **FREE + CINTA** distribuye los tiempos base en un tercio, dos tercios y el total de TIEMPO para I, II y III. Con 582 ms obtienes 194, 388 y 582 ms antes de TRIM.
 - **SYNC** usa la división seleccionada y los BPM efectivos. Si Tempo DAW está activo y el proyecto comunica su tempo, TAP y el campo manual quedan bloqueados. Desactiva Tempo DAW para marcar el pulso a mano.
 - **TRIM** desplaza la base de −75 % a +75 % incluso en SYNC. Por ejemplo, 1/8 a 120 BPM da 250 ms. Con Trim de +20 % se obtienen 300 ms. La lectura superior muestra el destino.
 - **HP y LP** acotan la banda de cada repetición. Si HP alcanza o supera LP, la banda se atenúa mucho. LFO Rate fija la velocidad y LFO Depth la excursión. La última fila añade saturación, wow y flutter propios.
@@ -90,4 +91,6 @@ El VST3 ofrece estas asignaciones en el canal MIDI 1 mediante `IMidiMapping`. En
 | 16 | Fuera de eje | Azimut y compatibilidad mono |
 | 17 | La bestia | Combinación de módulos para tocar en directo |
 
-Todas las imágenes de esta guía proceden del editor local en Chromium con datos de control simulados. [Volver a la portada](../README.md)
+Las capturas de Cinta y Cabezales proceden del ensayo de UI01 en WKWebView. Las otras cuatro ilustran los paneles de RC1 en Chromium. Todas utilizan datos de control simulados.
+
+[Pruebas del tiempo maestro](ui01.md#tiempo-maestro-en-la-escena-11) · [Volver a la portada](../README.md)

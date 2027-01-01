@@ -1,16 +1,27 @@
-# Instalación privada · 1.0.0 RC1 AUfix
+# Instalación privada · LAB-TAPED 1.0.1 UI01
 
-**El Mac de validación ya tiene instalado el AU corregido.** En ese equipo puedes pasar directamente a las [pruebas en Logic](validacion.md#protocolo-de-aceptación-en-estudio).
+El Mac de validación ya tiene instalados el AU y el VST3 de [1.0.1 UI01](ui01.md). Codex cotejó los nueve archivos instalados con el kit de macOS. SerxDev aprobó el AU en Logic Pro.
 
-Para una instalación nueva en Mac, el kit de referencia es `LAB-TAPED-1.0.0-RC1-macOS-Universal-AUfix.zip`. El VST3 de Windows conserva su entrega RC1. Comprueba los archivos con el manifiesto del paquete correspondiente. Los hashes históricos de RC1 y la variante archivada RC2 pertenecen a entregas distintas.
+**Identifica el kit por su nombre completo y coteja los archivos instalados con los originales de UI01.** UI01 y la [RC2 archivada](au-rc2.md) registran el mismo número de AU, 1.0.1 (`0x10001`). Los hashes de la RC1 original y los de RC1 AUfix también corresponden a otros paquetes.
 
-Extrae la carpeta completa, cierra el DAW y conserva cualquier versión anterior fuera de las carpetas que explora el anfitrión. Consulta la [lista de entregables de Codex](rc1-aufix.md#identificación-de-la-entrega-privada).
+## Proyectos de RC1
+
+**Duplica el proyecto de Logic antes de guardarlo con UI01.** Al abrir un estado de RC1, cada cabezal toma como referencia el valor de TIEMPO guardado. La prueba de migración se efectuó en anfitriones de ensayo. Mantén el original si quieres poder volver a RC1.
+
+| Estado del plugin | RC1 AUfix | UI01 | Prueba de migración de Codex |
+|---|---:|---:|---|
+| AUv2 | 380 bytes | 392 bytes | ClassInfo del AU validado |
+| VST3 | 388 bytes | 400 bytes | 17 estados generados con el VST3 de RC1 |
+
+Los 12 bytes adicionales guardan tres referencias de 32 bits. RC1 desconoce el estado ampliado. Restaurar los plugins deja intactos los proyectos guardados con UI01 y no los convierte a RC1.
+
+Para una instalación nueva, extrae el kit UI01 completo, cierra el DAW y conserva cualquier versión anterior fuera de las carpetas que explora el anfitrión.
 
 ## Mac · Intel y Apple Silicon
 
-Objetivo mínimo de compilación macOS 12. Los dos formatos llevan las arquitecturas x86_64 y arm64. La firma ad hoc permite comprobar la integridad local. La identidad del desarrollador y la notarización quedan pendientes.
+Los dos formatos llevan las arquitecturas x86_64 y arm64. La firma ad hoc permite comprobar la integridad local. La identidad del desarrollador y la notarización quedan pendientes.
 
-1. Sigue las instrucciones del kit AUfix para instalar ambos formatos en tu cuenta. Si ya hay una copia corregida y validada, consérvala.
+1. Sigue las instrucciones del kit UI01 para instalar ambos formatos en tu cuenta.
 2. Para la instalación manual, abre Ir → Ir a la carpeta en Finder. Copia `LAB-TAPED.component` a `~/Library/Audio/Plug-Ins/Components/` para Logic Pro. Para un anfitrión VST3, copia `LAB-TAPED.vst3` a `~/Library/Audio/Plug-Ins/VST3/`.
 3. Con los dos formatos instalados, abre `Validar.command`. Anota dónde guarda el informe de integridad, auval y los dos anfitriones de prueba. Los ensayos se ejecutan sin reproducir audio por los monitores.
 4. Abre Logic Pro y revisa el Gestor de módulos. Localiza **VITLABCOD Audio Pro** y **LAB-TAPED**. Si no aparece, solicita un nuevo análisis del componente. Para la prueba VST3 utiliza un DAW que cargue VST3.
@@ -26,6 +37,8 @@ Si macOS bloquea el archivo, conserva el aviso. La entrega privada de fuentes pe
 
 ## Windows x64
 
+El VST3 y el validador se han compilado e inspeccionado. Los pasos siguientes forman parte de la prueba pendiente en Windows.
+
 1. Ejecuta `Validar.cmd` en la carpeta extraída. Comprueba SHA-256 mediante PowerShell y prueba el binario de esa carpeta. Guarda el informe de la ruta que muestra la consola.
 2. Copia **la carpeta entera** `LAB-TAPED.vst3` a `%CommonProgramFiles%\VST3\`. Debe conservar `Contents\x86_64-win\LAB-TAPED.vst3` y `Contents\Resources\`. Es posible que Windows solicite permisos de escritura.
 3. Ejecuta una nueva exploración en tu DAW de 64 bits. Abre LAB-TAPED como efecto de audio.
@@ -35,4 +48,8 @@ El plugin y el anfitrión de prueba de Windows se entregan sin firma Authenticod
 
 ## Retirar o sustituir
 
-Cierra el DAW y mueve únicamente los paquetes LAB-TAPED instalados fuera de las rutas anteriores. Si procede, recupera tu copia anterior y vuelve a analizar los plugins. Si falla la carga, registra la versión del sistema, arquitectura, DAW, formato, frecuencia, bloque y mensaje de error. [Protocolo de prueba](validacion.md) · [Portada](../README.md)
+Para volver de UI01 a RC1 AUfix en el Mac de pruebas, cierra los anfitriones, extrae el respaldo privado y sigue sus instrucciones de integridad, comprobación y restauración. El procedimiento conserva UI01 y se detiene si encuentra otra versión. Codex ensayó la reversión en una biblioteca simulada. Vuelve a analizar los plugins y abre la copia del proyecto correspondiente a la versión que has recuperado.
+
+Para retirar el plugin manualmente, cierra el DAW y mueve solo los paquetes LAB-TAPED instalados fuera de las rutas anteriores. Si falla la carga, registra la versión del sistema, arquitectura, DAW, formato, frecuencia, bloque y mensaje de error.
+
+[Protocolo de prueba](validacion.md) · [Portada](../README.md)
