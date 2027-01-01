@@ -1,5 +1,11 @@
 # Historial de LAB-TAPED
 
+## AUv2 1.0.1 RC2 · 1 de enero de 2027
+
+- [Informe del M5 y revisión del AU](docs/au-rc2.md). La RC1 pasó los ensayos locales de VST3. El AU falló la consulta individual de nombres de siete parámetros.
+- La RC2 incorpora conversión de texto en ambos sentidos, lectura del valor actual y manejo coherente de memoria compartida. Se mantiene la sesión y la identidad del componente. El estado de validación de la RC2 queda pendiente de auval.
+- Sin cambios en los VST3, DSP-05 Miel, el frontal ni las 17 escenas.
+
 ## 1.0.0 RC1 · 1 de enero de 2027
 
 - Integración de DSP-05 Miel en Audio Unit para macOS universal y VST3 para macOS universal y Windows x64.

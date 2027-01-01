@@ -1,0 +1,56 @@
+LAB-TAPED · Audio Unit 1.0.1 RC2 · 2027-01-01 · Linux x86_64
+Antes de la corrección · RC1 · interfaz AU simulada con FakeCF
+Error · ID 0 · valor 0 · OSStatus -10879
+Error · ID 0 · valor 1 · OSStatus -10879
+Error · ID 0 · valor 2 · OSStatus -10879
+Error · ID 34 · valor 0 · OSStatus -10879
+Error · ID 34 · valor 7 · OSStatus -10879
+Error · ID 34 · valor 20 · OSStatus -10879
+Error · ID 43 · valor 0 · OSStatus -10879
+Error · ID 43 · valor 10 · OSStatus -10879
+Error · ID 43 · valor 20 · OSStatus -10879
+Error · ID 52 · valor 0 · OSStatus -10879
+Error · ID 52 · valor 12 · OSStatus -10879
+Error · ID 52 · valor 20 · OSStatus -10879
+Error · ID 53 · valor 0 · OSStatus -10879
+Error · ID 53 · valor 0 · OSStatus -10879
+Error · ID 53 · valor 2 · OSStatus -10879
+Error · ID 57 · valor 0 · OSStatus -10879
+Error · ID 57 · valor 0 · OSStatus -10879
+Error · ID 57 · valor 2 · OSStatus -10879
+Error · ID 87 · valor 0 · OSStatus -10879
+Error · ID 87 · valor 0 · OSStatus -10879
+Error · ID 87 · valor 2 · OSStatus -10879
+Valores mínimo, inicial y máximo · 0/21 en 7 selectores
+
+Después · RC2 · interfaz AU simulada con FakeCF
+LAB-TAPED AUv2 · Host simulado en Linux con FakeCF. Sin auval ni Logic.
+PASS · 94 parámetros, 17 escenas, nombres, tres rutas, automatización, estado, bloque no válido y disparadores no reproducidos.
+PASS · 44100 Hz, 1 → 1, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 44100 Hz, 1 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 44100 Hz, 2 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 48000 Hz, 1 → 1, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 48000 Hz, 1 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 48000 Hz, 2 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 88200 Hz, 1 → 1, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 88200 Hz, 1 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 88200 Hz, 2 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 96000 Hz, 1 → 1, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 96000 Hz, 1 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 96000 Hz, 2 → 2, tempo del host y manual, callback, conexión, cola tras silencio, reset y bypass exacto.
+PASS · 132 solicitudes de entrada. Estéreo → mono rechazado. Cierre del componente.
+Valores mínimo, inicial y máximo · 21/21 en 7 selectores
+PASS · 7 selectores entre 94 parámetros con indicadores verificados, 75/75 conversiones en ambos sentidos, 7/7 valores actuales.
+PASS · Propiedades 33/38, solo lectura, ámbito, tamaños, ID, límites, nulos y etiquetas desconocidas. Linux con FakeCF.
+PASS · 240 buffer configurations · 4 rates × 3 layouts × 4 block sizes × 5 modes · bit-exact render within each group.
+PASS · 240 buffer configurations · 4 rates × 3 layouts × 4 block sizes × 5 modes · bit-exact render within each group.
+PASS · reference output equals RC2 sample for sample
+8bb90a7edb75328d57ed40c89240c196f08c13a7cba82592cca34b0e9f30da05  build/finalqa/release/cases.f32
+8bb90a7edb75328d57ed40c89240c196f08c13a7cba82592cca34b0e9f30da05  build/finalqa/release/rc1.f32
+
+Inspección estática · pendiente de ejecución en macOS
+OK LAB-TAPED.component · x86_64 · 28 páginas SHA-256 · ad hoc sin CMS · _TapedFactory
+OK LAB-TAPED.component · arm64 · 34 páginas SHA-256 · ad hoc sin CMS · _TapedFactory
+OK com.vitlabcod.LABTAPED.au · 1 recursos sellados · SHA-256 dc45f1f9b646b141e52358ab90d3a6abfb14120aead1958bf965a239004f9399
+OK · Editor Miel idéntico a RC1 · SHA-256 b3485a2abbd5ed92cc2dc4e7443732320324db9b11d0d403910fcd4a6db71fc5
+PASS · Verificación estática del AU universal, pendiente de auval en macOS

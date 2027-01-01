@@ -1,5 +1,7 @@
 # Informe de validación · RC1
 
+> Documento histórico de la RC1. Consulta los [resultados posteriores en el Mac y la revisión del AU](au-rc2.md) antes de instalar o evaluar el componente.
+
 **1 de enero de 2027 · Compilación cruzada desde Linux x86-64**
 
 La referencia aprobada es LAB-TAPED DSP-05 Miel. El estado de la candidata nativa sigue abierto hasta comprobar los sistemas de destino. Una prueba de anfitrión en Linux cubre el motor y sus adaptadores en esa plataforma. Las estructuras Mach-O y PE se inspeccionan por separado.

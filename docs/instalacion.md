@@ -1,5 +1,7 @@
 # Instalación privada · 1.0.0 RC1
 
+> Documento histórico de la RC1. Consulta los [resultados posteriores en el Mac y la revisión del AU](au-rc2.md) antes de instalar o evaluar el componente.
+
 Los ZIP de prueba se entregan por separado. Extrae la carpeta completa antes de instalar. Cierra el DAW y conserva cualquier versión anterior fuera de las carpetas que explora el anfitrión. Comprueba los [identificadores y hashes de la compilación](pruebas/paquetes.txt).
 
 ## Mac · Intel y Apple Silicon
